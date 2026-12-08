@@ -1,0 +1,6 @@
+app/
+.install.lock
+cache/
+logs/
+ENVIRONMENT
+.install-*/
