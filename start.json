@@ -3,7 +3,7 @@
     {
       "method": "shell.run",
       "params": {
-        "message": "start \"\" \"app\\Open Generative AI.exe\""
+        "message": "start /wait \"\" \"app\\Open Generative AI.exe\""
       }
     }
   ]
